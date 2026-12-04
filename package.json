@@ -1,12 +1,12 @@
 {
   "name": "who-died",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bitmask and lookup table solution to find the positions of the people who died, without loops",
   "main": "index.js",
   "scripts": {
     "test": "jest"
   },
-  "author": "",
+  "author": "Filipe Mendes Arruda",
   "license": "ISC",
   "devDependencies": {
     "jest": "^29.5.0"
