@@ -13,3 +13,25 @@ Just make an AND comparison between the sequence of bits and the sequence of bit
 # Credits
 
 I would like to thank my friend [Luciano Aparecido Gonçalves](https://www.linkedin.com/in/lucianoag) for the idea of this problem and for the help in the implementation.
+
+# Usage
+
+`index.js` exports `solution(input)`. Only the lowest four bits of `input` are used, where each bit is one person and `0` means that the person died. The function returns the 1-based positions of the people who died, counting from the most significant of the four bits.
+
+```js
+const { solution } = require('./index');
+
+solution(0b1111); // []        nobody died
+solution(0b0111); // [1]       person 1 died
+solution(0b0011); // [1, 2]    persons 1 and 2 died
+solution(0b0000); // [1, 2, 3, 4]
+```
+
+## Tests
+
+```
+npm install
+npm test
+```
+
+The tests use Jest (see `index.spec.js`) and cover all 16 combinations.
